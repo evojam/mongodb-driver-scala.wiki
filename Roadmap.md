@@ -1,7 +1,4 @@
 # Roadmap
-## **25.06.2015** - version 0.4.x
-1. Simple implementation of MapReduce on String
-2. Extend SingleResult for findAndModify with sort, projection
 
 ## **late July 2015** - version 1.0.x
 1. More tests (ScalaCheck)
