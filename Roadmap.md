@@ -1,9 +1,12 @@
 # Roadmap
 
-## **late July 2015** - version 1.0.x
-1. More tests (ScalaCheck)
+## **3rd week of July 2015** - version 0.5.x
+1. More tests
 2. Implement bulk write
-3. Performance testing, compare with ReactiveMongo and mongo-scala-driver
+
+## **mid August 2015** - version 1.0.x
+1. Performance testing, compare with ReactiveMongo and mongo-scala-driver
+2. Codec optimization
 
 ## **Aug-Sept 2015** - version 1.1.x
 1. Extend Cursor with ReactiveStreams publisher/subscriber interface, add backpressure 
