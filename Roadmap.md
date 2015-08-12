@@ -1,9 +1,5 @@
 # Roadmap
 
-## **3rd week of July 2015** - version 0.5.x
-1. More tests
-2. Implement bulk write
-
 ## **mid August 2015** - version 1.0.x
 1. Performance testing, compare with ReactiveMongo and mongo-scala-driver
 2. Codec optimization
